@@ -1,0 +1,60 @@
+{
+  "os": "Windows-10-10.0.19045-SP0",
+  "machine": "AMD64",
+  "mode": "READ_ONLY_FIRMWARE_AUDIT",
+  "dmar_found": true,
+  "ivrs_found": false,
+  "tables": [
+    {
+      "iommu_vendor": "Intel VT-d (DMAR)",
+      "header": {
+        "signature": "DMAR",
+        "length_bytes": 320,
+        "revision": 1,
+        "checksum_valid": true,
+        "oem_id": "INTEL",
+        "oem_table_id": "HSW \u0000\u0000\u0000\u0000",
+        "oem_revision": "0x1",
+        "creator_id": "INTL"
+      },
+      "host_address_width_bits": 39,
+      "intr_remap_supported": true,
+      "x2apic_opt_out": false,
+      "drhd_unit_count": 2,
+      "rmrr_count": 2,
+      "atsr_count": 0,
+      "other_remapping_structs": 4,
+      "drhd_units": [
+        {
+          "drhd_index": 0,
+          "flags": "0x0",
+          "include_pci_all": false,
+          "pci_segment": 0,
+          "mmio_register_base_hex": "0xfed90000",
+          "ecap_reg_addr_hex": "0xfed90010",
+          "rtaddr_reg_addr_hex": "0xfed90020",
+          "gcmd_reg_addr_hex": "0xfed90018",
+          "iqt_reg_addr_hex": "0xfed90088",
+          "iqa_reg_addr_hex": "0xfed90090",
+          "irta_reg_addr_hex": "0xfed900b8",
+          "iotlb_offset_formula": "ECAP_REG.IRO * 16 + 0x08 (Eq. 1 in main.tex)"
+        },
+        {
+          "drhd_index": 1,
+          "flags": "0x1",
+          "include_pci_all": true,
+          "pci_segment": 0,
+          "mmio_register_base_hex": "0xfed91000",
+          "ecap_reg_addr_hex": "0xfed91010",
+          "rtaddr_reg_addr_hex": "0xfed91020",
+          "gcmd_reg_addr_hex": "0xfed91018",
+          "iqt_reg_addr_hex": "0xfed91088",
+          "iqa_reg_addr_hex": "0xfed91090",
+          "irta_reg_addr_hex": "0xfed910b8",
+          "iotlb_offset_formula": "ECAP_REG.IRO * 16 + 0x08 (Eq. 1 in main.tex)"
+        }
+      ]
+    }
+  ],
+  "source_api": "Windows GetSystemFirmwareTable('ACPI')"
+}

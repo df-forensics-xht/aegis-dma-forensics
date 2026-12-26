@@ -1,0 +1,9 @@
+test_case,trials,passed,pass_rate_pct,elapsed_ms,verdict
+F1_SLPT_Redirect_A1,50,50,100.0,60.71,DENY + TBL_TAMPER
+F2_Fault_Masking_A2,50,50,100.0,59.01,DENY + TBL_TAMPER
+F3_RTADDR_Swap_A3,50,50,100.0,42.38,SHADOW_SYNC (BDF* pinned)
+F4_Stale_IOTLB_QI_A4,50,50,100.0,1210.19,QI_UPGRADE + SPOOF_CONFIRMED
+F5_Benign_Live_Smear,50,50,100.0,914.86,Converged on re-read (0% FPR)
+F6_Single_Bit_Tamper,50,50,100.0,890.39,DIGEST_MISMATCH / FRAME_TAMPER
+F7_Unlogged_Fallback_Bmp,50,50,100.0,1012.14,SPOOF_COUNT_MISMATCH
+F8_Audit_CRC_Epoch,50,50,100.0,1009.52,CRC_FAIL / EPOCH_FAIL

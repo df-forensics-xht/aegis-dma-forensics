@@ -1,0 +1,1 @@
+# AegisDMA Tier 1 & Tier 3 use 100% Python Standard Library (Python >= 3.8).

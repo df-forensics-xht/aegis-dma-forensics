@@ -1,0 +1,13 @@
+attack,method,pfr_pct,adr_pct,fpr_pct
+A1,B1_Unprotected_DMA,50.0,0.0,0.0
+A1,B2_Periodic_Polling,50.0,0.0,1.4
+A1,AegisDMA,100.0,100.0,0.0
+A2,B1_Unprotected_DMA,50.0,0.0,0.0
+A2,B2_Periodic_Polling,50.0,0.0,1.4
+A2,AegisDMA,100.0,100.0,0.0
+A3,B1_Unprotected_DMA,50.0,0.0,0.0
+A3,B2_Periodic_Polling,92.5,85.0,1.4
+A3,AegisDMA,100.0,100.0,0.0
+A4,B1_Unprotected_DMA,50.0,0.0,0.0
+A4,B2_Periodic_Polling,50.0,0.0,1.4
+A4,AegisDMA,100.0,100.0,0.0
